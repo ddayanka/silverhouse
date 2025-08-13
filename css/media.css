@@ -1,0 +1,66 @@
+@media screen and (max-width:1140px) {
+    .header__nav-list {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .maintext__wrap {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .footer__wrap{
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+    .footer__right-list{
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .maintext__left {
+        max-width: 600px;
+        width: 100%;
+    }
+
+    .maintext__left-why {
+        font-size: 18px;
+    }
+
+    .maintext__left-desc {
+        font-size: 14px;
+    }
+
+    .maintext__right {
+        max-width: 280px;
+        width: 100%;
+    }
+
+    .maintext__right-contact {
+        font-size: 18px;
+    }
+
+    .maintext__right-adress {
+        font-size: 14px;
+    }
+
+    .maintext__right-number {
+        font-size: 14px;
+    }
+    .maintext__right-mail{
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width:630px) {
+    .maintext__left {
+        max-width: 400px;
+        width: 100%;
+    }
+}
